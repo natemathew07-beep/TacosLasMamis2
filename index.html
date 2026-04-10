@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tacos Las Mamis | Authentic Mexican Food Truck</title>
+  <meta
+    name="description"
+    content="Tacos Las Mamis in Cedar Park, TX. Authentic Mexican food truck serving birria tacos, quesatacos, ramen, consomé, quesadillas, fries, and homemade tres leches cake."
+  />
+  <meta
+    name="keywords"
+    content="Tacos Las Mamis, Cedar Park tacos, birria tacos, Mexican food truck, quesatacos, consome, birria ramen, Whitestone Blvd tacos"
+  />
+  <meta name="theme-color" content="#12b7b2" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800&family=Pacifico&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- TOP ANNOUNCEMENT BAR -->
+<div class="top-bar">
+  <div class="container top-bar-inner">
+    <p>
+      <i class="fa-solid fa-pepper-hot"></i>
+      Authentic Mexican street food in Cedar Park
+    </p>
+    <a href="tel:7372981420">
+      <i class="fa-solid fa-phone"></i>
+      (737) 298-1420
+    </a>
+  </div>
+</div>
+
+  <!-- MOBILE / DESKTOP CHOICE OVERLAY -->
+  <div class="device-overlay" id="deviceOverlay">
+    <div class="device-box">
+      <div class="device-logo-wrap">
+        <img src="logo.png" alt="Tacos Las Mamis Logo" class="device-logo" />
+      </div>
+
+      <p class="device-kicker">Bienvenidos</p>
+      <h1>Choose Your Experience</h1>
+      <p class="device-text">
+        Pick the layout that fits your screen best for the smoothest experience.
+      </p>
+
+      <div class="device-buttons">
+        <button class="device-btn mobile-btn" onclick="applyMode('mobile')">
+  <i class="fa-solid fa-mobile-screen-button"></i>
+  <span>Mobile View</span>
+</button>
+
+<button class="device-btn desktop-btn" onclick="applyMode('desktop')">
+  <i class="fa-solid fa-desktop"></i>
+  <span>Desktop View</span>
+</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING BACKGROUND SHAPES -->
+  <div class="bg-blobs">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+    <span class="blob blob-4"></span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <img src="logo.png" alt="Tacos Las Mamis Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-top">Authentic Mexican Food</span>
+          <span class="brand-name">Tacos Las Mamis</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#welcome">Welcome</a>
+        <a href="#menu">Menu</a>
+        <a href="#visit">Visit Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav-panel" id="mobileNavPanel">
+    <a href="#welcome">Welcome</a>
+    <a href="#menu">Menu</a>
+    <a href="#visit">Visit Us</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main>
+<!-- HERO / WELCOME -->
+<section class="hero" id="welcome">
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-content">
+    <p class="hero-kicker">Authentic Mexican Food Truck • Cedar Park, TX</p>
+
+    <h1 class="hero-title">
+      AUTHENTIC<br />
+      <span>MEXICAN STREET FOOD</span>
+    </h1>
+
+    <p class="hero-subtext">
+      Fresh birria. Crispy quesatacos. Rich consomé. Bold flavor.
+      A colorful local food truck bringing real street-food energy to Cedar Park.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#menu" class="btn primary-btn">
+        <i class="fa-solid fa-utensils"></i>
+        View Menu
+      </a>
+
+      <a href="tel:7372981420" class="btn secondary-btn">
+        <i class="fa-solid fa-phone"></i>
+        Call Now
+      </a>
+
+      <a
+        href="https://maps.google.com/?q=1405+W+Whitestone+Blvd,+Cedar+Park,+TX+78613"
+        target="_blank"
+        class="btn glass-btn"
+      >
+        <i class="fa-solid fa-location-dot"></i>
+        Get Directions
+      </a>
+    </div>
+
+    <!-- QUICK INFO BAR -->
+    <div class="hero-info">
+      <div class="info-item">
+        <i class="fa-solid fa-location-dot"></i>
+        <span>1405 W Whitestone Blvd, Cedar Park</span>
+      </div>
+
+      <div class="info-item">
+        <i class="fa-solid fa-phone"></i>
+        <span>(737) 298-1420</span>
+      </div>
+
+      <div class="info-item">
+        <i class="fa-solid fa-clock"></i>
+        <span>Tue–Sat: 10AM – 7PM</span>
+      </div>
+    </div>
+
+    <div class="hero-proof">
+      <div class="proof-card">
+        <i class="fa-solid fa-fire"></i>
+        <span>Bold birria flavor</span>
+      </div>
+      <div class="proof-card">
+        <i class="fa-solid fa-truck"></i>
+        <span>Authentic food truck vibes</span>
+      </div>
+      <div class="proof-card">
+        <i class="fa-solid fa-star"></i>
+        <span>Local Cedar Park favorite</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCROLL INDICATOR -->
+  <div class="scroll-indicator">
+    <span></span>
+  </div>
+</section>
+
+<!-- QUICK ACTION BUTTONS -->
+<section class="quick-actions">
+  <div class="container">
+
+    <div class="action-grid">
+      <a href="#menu" class="action-card">
+        <i class="fa-solid fa-fire"></i>
+        <h3>Our Menu</h3>
+        <p>Birria, quesatacos, ramen & more</p>
+      </a>
+
+      <a href="#visit" class="action-card">
+        <i class="fa-solid fa-map-location-dot"></i>
+        <h3>Find Us</h3>
+        <p>Whitestone Blvd, Cedar Park</p>
+      </a>
+
+      <a href="#contact" class="action-card">
+        <i class="fa-solid fa-phone"></i>
+        <h3>Call Us</h3>
+        <p>(737) 298-1420</p>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FEATURE HIGHLIGHTS -->
+<section class="features">
+  <div class="container">
+
+    <div class="section-header">
+      <h2>Why People Love Us</h2>
+      <p>Real flavor. Real ingredients. Real street food.</p>
+    </div>
+
+    <div class="features-grid">
+
+      <div class="feature-card">
+        <i class="fa-solid fa-pepper-hot"></i>
+        <h3>Authentic Flavor</h3>
+        <p>Traditional recipes packed with bold Mexican taste.</p>
+      </div>
+
+      <div class="feature-card">
+        <i class="fa-solid fa-bowl-food"></i>
+        <h3>Fresh Made Daily</h3>
+        <p>Everything cooked fresh — no shortcuts.</p>
+      </div>
+
+      <div class="feature-card">
+        <i class="fa-solid fa-truck"></i>
+        <h3>Food Truck Vibes</h3>
+        <p>Street-style experience with modern quality.</p>
+      </div>
+
+      <div class="feature-card">
+        <i class="fa-solid fa-star"></i>
+        <h3>Top Rated</h3>
+        <p>Loved by locals all across Cedar Park.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT / STORY -->
+<section class="about-section">
+  <div class="container about-grid">
+
+    <div class="about-text">
+      <p class="section-tag">The Vibe</p>
+      <h2>Colorful, Authentic, and Full of Flavor</h2>
+      <p>
+        Tacos Las Mamis brings authentic Mexican food truck flavor to Cedar Park
+        with a bright, welcoming vibe and food that speaks for itself.
+      </p>
+      <p>
+        From crispy red tacos and cheesy quesatacos to rich birria ramen and
+        savory consomé, every order is made to feel bold, fresh, and comforting.
+      </p>
+      <p>
+        The truck’s tropical colors, floral logo, and street-food energy inspire
+        the whole experience — modern, vibrant, and rooted in real flavor.
+      </p>
+
+      <div class="about-points">
+        <div class="about-point">
+          <i class="fa-solid fa-check"></i>
+          <span>Authentic Mexican street food</span>
+        </div>
+        <div class="about-point">
+          <i class="fa-solid fa-check"></i>
+          <span>Fresh ingredients and rich birria flavor</span>
+        </div>
+        <div class="about-point">
+          <i class="fa-solid fa-check"></i>
+          <span>Bright tropical truck with a local Cedar Park feel</span>
+        </div>
+      </div>
+
+      <a href="#visit" class="btn primary-btn">
+        <i class="fa-solid fa-location-dot"></i>
+        Come Visit
+      </a>
+    </div>
+
+    <div class="about-visual">
+      <div class="about-main-photo">
+        <img src="truck.png" alt="Tacos Las Mamis food truck exterior" />
+      </div>
+
+      <div class="about-floating-card card-one">
+        <img src="taco6.png" alt="Cheesy birria quesatacos from Tacos Las Mamis" />
+      </div>
+
+      <div class="about-floating-card card-two">
+        <img src="drink.png" alt="Tacos Las Mamis drink in front of logo" />
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FULL MENU -->
+<section class="menu-section" id="menu">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="section-tag">Our Menu</p>
+      <h2>Authentic Flavor, Street Food Energy</h2>
+      <p>
+        Fresh birria, crispy tacos, savory broth, ramen, fries, and more —
+        made with bold flavor and served hot.
+      </p>
+    </div>
+
+    <div class="menu-grid">
+
+      <div class="menu-card featured-item">
+        <div class="menu-badge">Best Seller</div>
+        <img src="taco3.png" alt="Red birria tacos from Tacos Las Mamis" />
+        <div class="menu-card-content">
+          <h3>Red Tacos</h3>
+          <p>Crispy, flavorful birria tacos with onion and cilantro.</p>
+          <div class="menu-bottom">
+            <span class="price">$3.50</span>
+            <span class="menu-note">Street favorite</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="taco6.png" alt="Quesataco from Tacos Las Mamis" />
+        <div class="menu-card-content">
+          <h3>Quesataco</h3>
+          <p>Loaded with melty cheese and rich birria flavor.</p>
+          <div class="menu-bottom">
+            <span class="price">$4.50</span>
+            <span class="menu-note">Cheesy & crispy</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="taco2.png" alt="Mami taco from Tacos Las Mamis" />
+        <div class="menu-card-content">
+          <h3>Mami Taco</h3>
+          <p>Fresh tortilla, rich flavor, and that signature Mamis style.</p>
+          <div class="menu-bottom">
+            <span class="price">$4.50</span>
+            <span class="menu-note">Fresh made</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="soup1.png" alt="Birria ramen from Tacos Las Mamis" />
+        <div class="menu-card-content">
+          <h3>Birria Ramen</h3>
+          <p>Hot savory ramen packed with bold birria flavor.</p>
+          <div class="menu-bottom">
+            <span class="price">$9.00</span>
+            <span class="menu-note">Heavy hitter</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="fries.png" alt="Birria fries from Tacos Las Mamis" />
+        <div class="menu-card-content">
+          <h3>Birria Fries</h3>
+          <p>Fries, cheese, birria meat, cilantro, and onion.</p>
+          <div class="menu-bottom">
+            <span class="price">Popular</span>
+            <span class="menu-note">Loaded favorite</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="soup.png" alt="Consome from Tacos Las Mamis" />
+        <div class="menu-card-content">
+          <h3>Consomé</h3>
+          <p>Hot savory broth that’s perfect for dipping tacos.</p>
+          <div class="menu-bottom">
+            <span class="price">$2.00+</span>
+            <span class="menu-note">Must have</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="menu-list-box">
+      <div class="menu-list-header">
+        <h3>More Favorites</h3>
+        <p>Menu items and pricing</p>
+      </div>
+
+      <div class="menu-list-grid">
+        <div class="menu-list-item">
+          <span>Taco</span>
+          <strong>$3.50</strong>
+        </div>
+        <div class="menu-list-item">
+          <span>Quesataco</span>
+          <strong>$4.50</strong>
+        </div>
+        <div class="menu-list-item">
+          <span>Mami Taco</span>
+          <strong>$4.50</strong>
+        </div>
+        <div class="menu-list-item">
+          <span>Mami Quesadilla</span>
+          <strong>$7.00</strong>
+        </div>
+        <div class="menu-list-item">
+          <span>Mini Mami Quesadilla</span>
+          <strong>$5.50</strong>
+        </div>
+        <div class="menu-list-item">
+          <span>Mami Consomé</span>
+          <strong>$5.50</strong>
+        </div>
+        <div class="menu-list-item">
+          <span>Small Consomé (8oz)</span>
+          <strong>$2.00</strong>
+        </div>
+        <div class="menu-list-item">
+          <span>Large Consomé (12oz)</span>
+          <strong>$3.00</strong>
+        </div>
+        <div class="menu-list-item">
+          <span>Jumbo Consomé (16oz)</span>
+          <strong>$3.75</strong>
+        </div>
+        <div class="menu-list-item">
+          <span>Birria Ramen</span>
+          <strong>$9.00</strong>
+        </div>
+        <div class="menu-list-item">
+          <span>Vegan Mami Taco</span>
+          <strong>$4.50</strong>
+        </div>
+        <div class="menu-list-item">
+          <span>Vegetarian Quesadilla</span>
+          <strong>$7.00</strong>
+        </div>
+        <div class="menu-list-item">
+          <span>Tres Leches Cake</span>
+          <strong>$6.00</strong>
+        </div>
+      </div>
+
+      <div class="menu-small-note">
+        <p>
+          Menu items and prices may change. Call for current availability and specials.
+        </p>
+      </div>
+    </div>
+
+    <div class="menu-cta-wrap">
+      <a href="tel:7372981420" class="btn primary-btn">
+        <i class="fa-solid fa-phone"></i>
+        Call to Order
+      </a>
+
+      <a href="#visit" class="btn secondary-btn">
+        <i class="fa-solid fa-location-dot"></i>
+        Visit Us
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="section-tag">Gallery</p>
+      <h2>Street Food That Looks As Good As It Tastes</h2>
+      <p>
+        A closer look at the food, the color, and the whole Tacos Las Mamis vibe.
+      </p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item large">
+        <img src="truck.png" alt="Tacos Las Mamis food truck" />
+      </div>
+
+      <div class="gallery-item">
+        <img src="taco4.png" alt="Tacos in foil tray from Tacos Las Mamis" />
+      </div>
+
+      <div class="gallery-item">
+        <img src="bigfries.png" alt="Loaded birria fries from Tacos Las Mamis" />
+      </div>
+
+      <div class="gallery-item">
+        <img src="drink.png" alt="Drink in front of Tacos Las Mamis logo" />
+      </div>
+
+      <div class="gallery-item wide">
+        <img src="taco1.png" alt="Tacos and consome from Tacos Las Mamis" />
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- VISIT / CONTACT -->
+<section class="visit-section" id="visit">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="section-tag">Visit Us</p>
+      <h2>Visit The Truck</h2>
+      <p>
+        We’re serving up authentic Mexican food in Cedar Park with bold flavor,
+        colorful vibes, and a menu worth the stop.
+      </p>
+    </div>
+
+    <div class="visit-grid">
+
+      <div class="visit-card location-card">
+        <div class="visit-icon">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <h3>Location</h3>
+        <p>1405 W Whitestone Blvd</p>
+        <p>Cedar Park, TX 78613</p>
+
+        <div class="visit-btns">
+          <a
+            href="https://maps.google.com/?q=1405+W+Whitestone+Blvd,+Cedar+Park,+TX+78613"
+            target="_blank"
+            class="btn secondary-btn"
+          >
+            <i class="fa-solid fa-map"></i>
+            Open Maps
+          </a>
+        </div>
+      </div>
+
+      <div class="visit-card hours-card">
+        <div class="visit-icon">
+          <i class="fa-solid fa-clock"></i>
+        </div>
+        <h3>Hours</h3>
+
+        <div class="hours-list">
+          <div class="hour-row"><span>Tuesday</span><span>10 AM – 7 PM</span></div>
+          <div class="hour-row"><span>Wednesday</span><span>10 AM – 7 PM</span></div>
+          <div class="hour-row"><span>Thursday</span><span>10 AM – 7 PM</span></div>
+          <div class="hour-row"><span>Friday</span><span>10 AM – 7 PM</span></div>
+          <div class="hour-row"><span>Saturday</span><span>10 AM – 7 PM</span></div>
+          <div class="hour-row closed"><span>Sunday</span><span>Closed</span></div>
+          <div class="hour-row closed"><span>Monday</span><span>Closed</span></div>
+        </div>
+      </div>
+
+      <div class="visit-card contact-card" id="contact">
+        <div class="visit-icon">
+          <i class="fa-solid fa-phone-volume"></i>
+        </div>
+        <h3>Contact Us</h3>
+        <p>Have questions or want to place an order?</p>
+
+        <a href="tel:7372981420" class="contact-link">
+          <i class="fa-solid fa-phone"></i>
+          <span>(737) 298-1420</span>
+        </a>
+
+        <div class="visit-btns">
+          <a href="tel:7372981420" class="btn primary-btn">
+            <i class="fa-solid fa-phone"></i>
+            Call Now
+          </a>
+
+          <a
+            href="https://share.google/P0sZr9D3Og7eOmWjU"
+            target="_blank"
+            class="btn review-btn"
+          >
+            <i class="fa-solid fa-star"></i>
+            Google Reviews
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <img src="logo.png" alt="Tacos Las Mamis Logo" />
+      <h3>Tacos Las Mamis</h3>
+      <p>Authentic Mexican street food in Cedar Park, Texas.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#welcome">Welcome</a>
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>(737) 298-1420</p>
+      <p>1405 W Whitestone Blvd</p>
+      <p>Cedar Park, TX 78613</p>
+    </div>
+
+    <div class="footer-hours">
+      <h4>Hours</h4>
+      <p>Tue–Sat: 10AM – 7PM</p>
+      <p>Sunday: Closed</p>
+      <p>Monday: Closed</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>© 2026 Tacos Las Mamis. All rights reserved.</p>
+      <a href="https://share.google/P0sZr9D3Og7eOmWjU" target="_blank">
+        <i class="fa-solid fa-star"></i>
+        View Google Listing
+      </a>
+    </div>
+  </div>
+</footer>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
